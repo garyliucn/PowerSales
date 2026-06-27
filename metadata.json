@@ -1,0 +1,8 @@
+{
+  "name": "海豚 AI 销售增长作战系统（虚拟电厂售电版）",
+  "description": "面向售电公司与虚拟电厂运营商的 AI 驱动型销售增长中台，提供账单解析、节省测算及入市管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_LLM_API"
+  ]
+}
